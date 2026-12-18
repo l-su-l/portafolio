@@ -1,8 +1,4 @@
 import { useState } from 'react';
-import Button from '../components/Button.jsx';
-import Habilidades from '../components/Habilidades.jsx';
-import Projects from '../sections/Projects.jsx';
-
 const About = () => {
   const [hasCopied, setHasCopied] = useState(false);
 

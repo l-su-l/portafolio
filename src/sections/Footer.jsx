@@ -4,7 +4,7 @@ const Footer = () => {
       <div className="text-white-500 flex w-full justify-between items-center">
         <p>Terms & Conditions | Privacy Policy</p>
         
-        <div className="flex justify-center border w-[40%] py-1 pl-7">
+        <div className="flex justify-center w-[40%] py-1 pl-7">
 
           <div className="social-icon">
             <img src={`${import.meta.env.BASE_URL}assets/github.svg`} alt="github" className="w-1/2 h-1/2" />
