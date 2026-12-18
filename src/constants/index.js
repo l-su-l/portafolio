@@ -1,18 +1,8 @@
 export const navLinks = [
   {
-    id: 0,
-    name: 'Acerca de',
-    href: '#Acerca_mi',
-  },
-  {
     id: 1,
-    name: 'Proyectos',
+    name: '',
     href: '#proyectos',
-  },
-  {
-    id: 2,
-    name: 'Contacto',
-    href: '#Contacto',
   },
 ];
 
