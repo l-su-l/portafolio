@@ -30,10 +30,10 @@ const Projects = () => {
   const currentProject = myProjects[selectedProjectIndex];
 
   return (
-    <section id="proyectos" className="c-space mb-1 mx-1 mt-[14%] pb-20">
+    <section id="proyectos" className="c-space mb-1 mx-1 mt-[12%] pb-20">
 
-      <div className="flex flex-col items-center justify-center text-center mb-12">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black-300 border border-black-200 mb-6">
+      <div className="flex flex-col items-center justify-center text-center mb-4">
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black-300 border border-black-200">
           <span className="text-xs font-semibold text-white-600 uppercase tracking-wider">Proyectos</span>
         </div>
       </div>
