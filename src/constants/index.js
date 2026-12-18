@@ -86,9 +86,9 @@ export const myProjects = [
   },
   {
     title: '•» ᴘᴏʀᴛᴀꜰᴏʟɪᴏ | ꜱᴇʙᴀꜱᴛɪᴀɴ ᴀᴄᴜɴᴀ ᴅᴇꜱᴀʀʀᴏʟʟᴀᴅᴏʀ ꜰᴜʟʟ ꜱᴛᴀᴄᴋ | ʙᴀᴄᴋᴇɴᴅ ᴘʏᴛʜᴏɴ | ʀᴇᴀᴄᴛ ᴅᴇᴠᴇʟᴏᴘᴇʀ «•',
-    desc: 'Portafolio interactivo diseñado para mostrar conocimiento en el desarrollo de proyectos especificos.',
+    desc: '',
     subdesc:
-      'Se busca sensación inmersiva con Escena, modelos 3D y animaciones aplicando tecnologías en el desarrollo web. El diseño es completamente responsivo y publico de, dando una visualización óptima en dispositivos',
+      'Se busca sensación inmersiva con Escena, modelos 3D y animaciones aplicando tecnologías en el desarrollo web. El diseño es completamente responsivo y publico dando una visualización óptima en dispositivos',
     href: 'https://www.youtube.com/watch?v=y5vE8y_f_OM',
     texture: `${import.meta.env.BASE_URL}textures/project/project2.mp4`,
     logo: `${import.meta.env.BASE_URL}assets/SA.png`,

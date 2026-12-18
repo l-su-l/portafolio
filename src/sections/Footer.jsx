@@ -2,7 +2,6 @@ const Footer = () => {
   return (
     <div className="pl-1 mx-1 mb-1 flex justify-between items-center flex-wrap text-xs">
       <div className="text-white-500 flex w-full justify-between items-center">
-        <p>Terms & Conditions | Privacy Policy</p>
         
         <div className="flex justify-center w-[40%] py-1 pl-7">
 
@@ -18,8 +17,6 @@ const Footer = () => {
 
         </div>
       </div>
-
-      <p className="text-white-500 absolute bottom-[2px]">© 2023 By Sebastian A. All rights reserved.</p>
     </div>
   );
 };

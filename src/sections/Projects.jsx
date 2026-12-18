@@ -34,14 +34,8 @@ const Projects = () => {
 
       <div className="flex flex-col items-center justify-center text-center mb-12">
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black-300 border border-black-200 mb-6">
-          <span className="text-xs font-semibold text-white-600 uppercase tracking-wider">Proyectos Destacados</span>
+          <span className="text-xs font-semibold text-white-600 uppercase tracking-wider">Proyectos</span>
         </div>
-        <h2 className="text-4xl md:text-5xl font-black text-white tracking-tight mb-3 animatedText">
-          Mis Proyectos
-        </h2>
-        <p className="text-[#afb0b6] text-lg max-w-xl animatedText" style={{ animationDelay: '0.1s' }}>
-          Desarrollo de aplicaciones web interactivas con React, Three.js y tecnologías modernas de frontend y backend.
-        </p>
       </div>
 
       <div className="grid lg:grid-cols-12 grid-cols-1 gap-8 w-full items-start">
